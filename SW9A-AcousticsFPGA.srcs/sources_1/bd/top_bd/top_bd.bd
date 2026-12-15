@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0x588CC262E0BD6528",
+      "boundary_crc": "0xBA05DDC7714F1784",
       "device": "xc7a35tcpg236-1",
       "gen_directory": "../../../../SW9A-AcousticsFPGA.gen/sources_1/bd/top_bd",
       "name": "top_bd",
@@ -31,7 +31,8 @@
       "bartlett_datapath_0": "",
       "btn_debounce_0": "",
       "xlslice_0": "",
-      "uart_mux_0": ""
+      "uart_mux_0": "",
+      "energy_threshold_0": ""
     },
     "interface_ports": {
       "AD5": {
@@ -2090,6 +2091,145 @@
             "direction": "I"
           }
         }
+      },
+      "energy_threshold_0": {
+        "vlnv": "xilinx.com:module_ref:energy_threshold:1.0",
+        "xci_name": "top_bd_energy_threshold_0_0",
+        "xci_path": "ip\\top_bd_energy_threshold_0_0\\top_bd_energy_threshold_0_0.xci",
+        "inst_hier_path": "energy_threshold_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "energy_threshold",
+          "boundary_crc": "0x0"
+        },
+        "interface_ports": {
+          "m_axis": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "24",
+                "value_src": "auto"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "0",
+                "value_src": "constant"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "m_axis_tdata",
+                "direction": "O",
+                "left": "191",
+                "right": "0"
+              },
+              "TVALID": {
+                "physical_name": "m_axis_tvalid",
+                "direction": "O"
+              },
+              "TREADY": {
+                "physical_name": "m_axis_tready",
+                "direction": "I"
+              }
+            }
+          },
+          "s_axis": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "24",
+                "value_src": "auto"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "0",
+                "value_src": "constant"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "s_axis_tdata",
+                "direction": "I",
+                "left": "191",
+                "right": "0"
+              },
+              "TVALID": {
+                "physical_name": "s_axis_tvalid",
+                "direction": "I"
+              },
+              "TREADY": {
+                "physical_name": "s_axis_tready",
+                "direction": "O"
+              }
+            }
+          }
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_BUSIF": {
+                "value": "m_axis:s_axis",
+                "value_src": "constant"
+              }
+            }
+          },
+          "reset_n": {
+            "type": "rst",
+            "direction": "I"
+          }
+        }
       }
     },
     "interface_nets": {
@@ -2165,10 +2305,16 @@
           "UART_TRANSACTION_HAN_0/s_axis_dsm"
         ]
       },
+      "energy_threshold_0_m_axis": {
+        "interface_ports": [
+          "energy_threshold_0/m_axis",
+          "bartlett_datapath_0/s_axis"
+        ]
+      },
       "xadc_demux_0_m_axis": {
         "interface_ports": [
-          "xadc_demux_0/m_axis",
-          "bartlett_datapath_0/s_axis"
+          "energy_threshold_0/s_axis",
+          "xadc_demux_0/m_axis"
         ]
       },
       "xadc_wiz_0_M_AXIS": {
@@ -2245,7 +2391,8 @@
           "data_storage_memory_0/clk",
           "bartlett_datapath_0/clk",
           "btn_debounce_0/clk",
-          "uart_mux_0/clk"
+          "uart_mux_0/clk",
+          "energy_threshold_0/clk"
         ]
       },
       "clk_wiz_0_clk_uart": {
@@ -2360,7 +2507,8 @@
           "bartlett_config_cont_0/reset_n",
           "UART_TRANSACTION_HAN_0/reset_n",
           "data_storage_memory_0/reset_n",
-          "bartlett_datapath_0/reset_n"
+          "bartlett_datapath_0/reset_n",
+          "energy_threshold_0/reset_n"
         ]
       },
       "xpm_cdc_gen_1_dest_arst": {

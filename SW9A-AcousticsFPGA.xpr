@@ -429,50 +429,56 @@
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
       </File>
+      <File Path="$PPRDIR/src/energy_threshold.vhd">
+        <FileInfo>
+          <Attr Name="UsedIn" Val="synthesis"/>
+          <Attr Name="UsedIn" Val="simulation"/>
+        </FileInfo>
+      </File>
       <File Path="$PSRCDIR/sources_1/bd/top_bd/top_bd.bd">
         <FileInfo>
           <Attr Name="UsedIn" Val="synthesis"/>
           <Attr Name="UsedIn" Val="implementation"/>
           <Attr Name="UsedIn" Val="simulation"/>
         </FileInfo>
-        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_UART_0_0/top_bd_UART_0_0.xci">
-          <Proxy FileSetName="top_bd_UART_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_xadc_wiz_0_0/top_bd_xadc_wiz_0_0.xci">
-          <Proxy FileSetName="top_bd_xadc_wiz_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_xpm_cdc_gen_0_0/top_bd_xpm_cdc_gen_0_0.xci">
-          <Proxy FileSetName="top_bd_xpm_cdc_gen_0_0"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_xbar_0/top_bd_xbar_0.xci">
-          <Proxy FileSetName="top_bd_xbar_0"/>
+        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_clk_wiz_0_3/top_bd_clk_wiz_0_3.xci">
+          <Proxy FileSetName="top_bd_clk_wiz_0_3"/>
         </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_bartlett_config_cont_0_0/top_bd_bartlett_config_cont_0_0.xci">
           <Proxy FileSetName="top_bd_bartlett_config_cont_0_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_xadc_demux_0_1/top_bd_xadc_demux_0_1.xci">
-          <Proxy FileSetName="top_bd_xadc_demux_0_1"/>
-        </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_UART_TRANSACTION_HAN_0_0/top_bd_UART_TRANSACTION_HAN_0_0.xci">
-          <Proxy FileSetName="top_bd_UART_TRANSACTION_HAN_0_0"/>
+        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_bartlett_datapath_0_0/top_bd_bartlett_datapath_0_0.xci">
+          <Proxy FileSetName="top_bd_bartlett_datapath_0_0"/>
         </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_data_storage_memory_0_0/top_bd_data_storage_memory_0_0.xci">
           <Proxy FileSetName="top_bd_data_storage_memory_0_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_bartlett_datapath_0_0/top_bd_bartlett_datapath_0_0.xci">
-          <Proxy FileSetName="top_bd_bartlett_datapath_0_0"/>
+        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_xadc_demux_0_1/top_bd_xadc_demux_0_1.xci">
+          <Proxy FileSetName="top_bd_xadc_demux_0_1"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_UART_0_0/top_bd_UART_0_0.xci">
+          <Proxy FileSetName="top_bd_UART_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_UART_TRANSACTION_HAN_0_0/top_bd_UART_TRANSACTION_HAN_0_0.xci">
+          <Proxy FileSetName="top_bd_UART_TRANSACTION_HAN_0_0"/>
         </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_btn_debounce_0_0/top_bd_btn_debounce_0_0.xci">
           <Proxy FileSetName="top_bd_btn_debounce_0_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_xpm_cdc_gen_0_1/top_bd_xpm_cdc_gen_0_1.xci">
-          <Proxy FileSetName="top_bd_xpm_cdc_gen_0_1"/>
-        </CompFileExtendedInfo>
         <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_command_reader_0_0/top_bd_command_reader_0_0.xci">
           <Proxy FileSetName="top_bd_command_reader_0_0"/>
         </CompFileExtendedInfo>
-        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_clk_wiz_0_3/top_bd_clk_wiz_0_3.xci">
-          <Proxy FileSetName="top_bd_clk_wiz_0_3"/>
+        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_xpm_cdc_gen_0_0/top_bd_xpm_cdc_gen_0_0.xci">
+          <Proxy FileSetName="top_bd_xpm_cdc_gen_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_xadc_wiz_0_0/top_bd_xadc_wiz_0_0.xci">
+          <Proxy FileSetName="top_bd_xadc_wiz_0_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_xbar_0/top_bd_xbar_0.xci">
+          <Proxy FileSetName="top_bd_xbar_0"/>
+        </CompFileExtendedInfo>
+        <CompFileExtendedInfo CompFileName="top_bd.bd" FileRelPathName="ip/top_bd_xpm_cdc_gen_0_1/top_bd_xpm_cdc_gen_0_1.xci">
+          <Proxy FileSetName="top_bd_xpm_cdc_gen_0_1"/>
         </CompFileExtendedInfo>
       </File>
       <File Path="$PGENDIR/sources_1/bd/top_bd/hdl/top_bd_wrapper.v">
@@ -1320,9 +1326,7 @@
     </Run>
     <Run Id="cmpy_dot_product_synth_1" Type="Ft3:Synth" SrcSet="cmpy_dot_product" Part="xc7a35tcpg236-1" ConstrsSet="cmpy_dot_product" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/cmpy_dot_product_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/cmpy_dot_product_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1331,9 +1335,7 @@
     </Run>
     <Run Id="axis_data_fifo_0_synth_1" Type="Ft3:Synth" SrcSet="axis_data_fifo_0" Part="xc7a35tcpg236-1" ConstrsSet="axis_data_fifo_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/axis_data_fifo_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/axis_data_fifo_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1342,9 +1344,7 @@
     </Run>
     <Run Id="cmpy_beamformer_synth_1" Type="Ft3:Synth" SrcSet="cmpy_beamformer" Part="xc7a35tcpg236-1" ConstrsSet="cmpy_beamformer" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/cmpy_beamformer_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/cmpy_beamformer_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1353,9 +1353,7 @@
     </Run>
     <Run Id="cmpy_rxx_synth_1" Type="Ft3:Synth" SrcSet="cmpy_rxx" Part="xc7a35tcpg236-1" ConstrsSet="cmpy_rxx" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/cmpy_rxx_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/cmpy_rxx_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1364,9 +1362,7 @@
     </Run>
     <Run Id="xfft_0_synth_1" Type="Ft3:Synth" SrcSet="xfft_0" Part="xc7a35tcpg236-1" ConstrsSet="xfft_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/xfft_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/xfft_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1375,9 +1371,7 @@
     </Run>
     <Run Id="top_bd_xpm_cdc_gen_0_0_synth_1" Type="Ft3:Synth" SrcSet="top_bd_xpm_cdc_gen_0_0" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_xpm_cdc_gen_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_xpm_cdc_gen_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_xpm_cdc_gen_0_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1386,9 +1380,7 @@
     </Run>
     <Run Id="top_bd_xadc_wiz_0_0_synth_1" Type="Ft3:Synth" SrcSet="top_bd_xadc_wiz_0_0" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_xadc_wiz_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_xadc_wiz_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_xadc_wiz_0_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1397,9 +1389,7 @@
     </Run>
     <Run Id="top_bd_xbar_0_synth_1" Type="Ft3:Synth" SrcSet="top_bd_xbar_0" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_xbar_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_xbar_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_xbar_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1408,9 +1398,7 @@
     </Run>
     <Run Id="top_bd_xpm_cdc_gen_0_1_synth_1" Type="Ft3:Synth" SrcSet="top_bd_xpm_cdc_gen_0_1" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_xpm_cdc_gen_0_1" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_xpm_cdc_gen_0_1_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_xpm_cdc_gen_0_1_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1419,9 +1407,7 @@
     </Run>
     <Run Id="top_bd_clk_wiz_0_3_synth_1" Type="Ft3:Synth" SrcSet="top_bd_clk_wiz_0_3" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_clk_wiz_0_3" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_clk_wiz_0_3_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_clk_wiz_0_3_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1430,9 +1416,7 @@
     </Run>
     <Run Id="top_bd_command_reader_0_0_synth_1" Type="Ft3:Synth" SrcSet="top_bd_command_reader_0_0" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_command_reader_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_command_reader_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_command_reader_0_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1441,9 +1425,7 @@
     </Run>
     <Run Id="top_bd_UART_0_0_synth_1" Type="Ft3:Synth" SrcSet="top_bd_UART_0_0" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_UART_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_UART_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_UART_0_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1452,9 +1434,7 @@
     </Run>
     <Run Id="top_bd_xadc_demux_0_1_synth_1" Type="Ft3:Synth" SrcSet="top_bd_xadc_demux_0_1" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_xadc_demux_0_1" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_xadc_demux_0_1_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_xadc_demux_0_1_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1463,9 +1443,7 @@
     </Run>
     <Run Id="top_bd_bartlett_config_cont_0_0_synth_1" Type="Ft3:Synth" SrcSet="top_bd_bartlett_config_cont_0_0" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_bartlett_config_cont_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_bartlett_config_cont_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_bartlett_config_cont_0_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1474,9 +1452,7 @@
     </Run>
     <Run Id="top_bd_UART_TRANSACTION_HAN_0_0_synth_1" Type="Ft3:Synth" SrcSet="top_bd_UART_TRANSACTION_HAN_0_0" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_UART_TRANSACTION_HAN_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_UART_TRANSACTION_HAN_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_UART_TRANSACTION_HAN_0_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1485,9 +1461,7 @@
     </Run>
     <Run Id="top_bd_data_storage_memory_0_0_synth_1" Type="Ft3:Synth" SrcSet="top_bd_data_storage_memory_0_0" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_data_storage_memory_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_data_storage_memory_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_data_storage_memory_0_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1496,9 +1470,7 @@
     </Run>
     <Run Id="top_bd_bartlett_datapath_0_0_synth_1" Type="Ft3:Synth" SrcSet="top_bd_bartlett_datapath_0_0" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_bartlett_datapath_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_bartlett_datapath_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_bartlett_datapath_0_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1507,9 +1479,7 @@
     </Run>
     <Run Id="top_bd_btn_debounce_0_0_synth_1" Type="Ft3:Synth" SrcSet="top_bd_btn_debounce_0_0" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_btn_debounce_0_0" Description="Vivado Synthesis Defaults" AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" IncludeInArchive="true" IsChild="false" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_btn_debounce_0_0_synth_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_btn_debounce_0_0_synth_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022">
-          <Desc>Vivado Synthesis Defaults</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Synthesis Defaults" Flow="Vivado Synthesis 2022"/>
         <Step Id="synth_design"/>
       </Strategy>
       <ReportStrategy Name="Vivado Synthesis Default Reports" Flow="Vivado Synthesis 2022"/>
@@ -1838,9 +1808,7 @@
     </Run>
     <Run Id="cmpy_dot_product_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="cmpy_dot_product" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="cmpy_dot_product_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/cmpy_dot_product_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/cmpy_dot_product_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -1857,9 +1825,7 @@
     </Run>
     <Run Id="axis_data_fifo_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="axis_data_fifo_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="axis_data_fifo_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/axis_data_fifo_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/axis_data_fifo_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -1876,9 +1842,7 @@
     </Run>
     <Run Id="cmpy_beamformer_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="cmpy_beamformer" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="cmpy_beamformer_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/cmpy_beamformer_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/cmpy_beamformer_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -1895,9 +1859,7 @@
     </Run>
     <Run Id="cmpy_rxx_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="cmpy_rxx" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="cmpy_rxx_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/cmpy_rxx_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/cmpy_rxx_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -1914,9 +1876,7 @@
     </Run>
     <Run Id="xfft_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="xfft_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="xfft_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/xfft_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/xfft_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -1933,9 +1893,7 @@
     </Run>
     <Run Id="top_bd_xpm_cdc_gen_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_xpm_cdc_gen_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_xpm_cdc_gen_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_xpm_cdc_gen_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_xpm_cdc_gen_0_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -1952,9 +1910,7 @@
     </Run>
     <Run Id="top_bd_xadc_wiz_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_xadc_wiz_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_xadc_wiz_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_xadc_wiz_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_xadc_wiz_0_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -1971,9 +1927,7 @@
     </Run>
     <Run Id="top_bd_xbar_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_xbar_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_xbar_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_xbar_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_xbar_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -1990,9 +1944,7 @@
     </Run>
     <Run Id="top_bd_xpm_cdc_gen_0_1_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_xpm_cdc_gen_0_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_xpm_cdc_gen_0_1_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_xpm_cdc_gen_0_1_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_xpm_cdc_gen_0_1_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -2009,9 +1961,7 @@
     </Run>
     <Run Id="top_bd_clk_wiz_0_3_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_clk_wiz_0_3" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_clk_wiz_0_3_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_clk_wiz_0_3_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_clk_wiz_0_3_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -2028,9 +1978,7 @@
     </Run>
     <Run Id="top_bd_command_reader_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_command_reader_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_command_reader_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_command_reader_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_command_reader_0_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -2047,9 +1995,7 @@
     </Run>
     <Run Id="top_bd_UART_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_UART_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_UART_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_UART_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_UART_0_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -2066,9 +2012,7 @@
     </Run>
     <Run Id="top_bd_xadc_demux_0_1_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_xadc_demux_0_1" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_xadc_demux_0_1_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_xadc_demux_0_1_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_xadc_demux_0_1_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -2085,9 +2029,7 @@
     </Run>
     <Run Id="top_bd_bartlett_config_cont_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_bartlett_config_cont_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_bartlett_config_cont_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_bartlett_config_cont_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_bartlett_config_cont_0_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -2104,9 +2046,7 @@
     </Run>
     <Run Id="top_bd_UART_TRANSACTION_HAN_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_UART_TRANSACTION_HAN_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_UART_TRANSACTION_HAN_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_UART_TRANSACTION_HAN_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_UART_TRANSACTION_HAN_0_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -2123,9 +2063,7 @@
     </Run>
     <Run Id="top_bd_data_storage_memory_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_data_storage_memory_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_data_storage_memory_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_data_storage_memory_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_data_storage_memory_0_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -2142,9 +2080,7 @@
     </Run>
     <Run Id="top_bd_bartlett_datapath_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_bartlett_datapath_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_bartlett_datapath_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_bartlett_datapath_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_bartlett_datapath_0_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
@@ -2161,9 +2097,7 @@
     </Run>
     <Run Id="top_bd_btn_debounce_0_0_impl_1" Type="Ft2:EntireDesign" Part="xc7a35tcpg236-1" ConstrsSet="top_bd_btn_debounce_0_0" Description="Default settings for Implementation." AutoIncrementalCheckpoint="false" WriteIncrSynthDcp="false" SynthRun="top_bd_btn_debounce_0_0_synth_1" IncludeInArchive="false" IsChild="false" GenFullBitstream="true" AutoIncrementalDir="$PSRCDIR/utils_1/imports/top_bd_btn_debounce_0_0_impl_1" AutoRQSDir="$PSRCDIR/utils_1/imports/top_bd_btn_debounce_0_0_impl_1">
       <Strategy Version="1" Minor="2">
-        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022">
-          <Desc>Default settings for Implementation.</Desc>
-        </StratHandle>
+        <StratHandle Name="Vivado Implementation Defaults" Flow="Vivado Implementation 2022"/>
         <Step Id="init_design"/>
         <Step Id="opt_design"/>
         <Step Id="power_opt_design"/>
